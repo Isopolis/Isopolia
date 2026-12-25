@@ -1,4 +1,4 @@
-# ISOPOLIA v1.0.0 — Normative Language-Agnostic Specification of `Noyau-0` (L1 Kernel)
+# ISOPOLIA v3.4 — Normative Language-Agnostic Specification of `Noyau-0` (L1 Kernel)
 
 **Status:** Normative Specification for Multi-Client & Differential Verification (`clients/`, Step 8.2)  
 **Target Equivalence:** Bit-for-bit binary, cryptographic, arithmetic, and `state_root` equivalence with `crates/isopolia-noyau0` (Act II reference kernel crate).

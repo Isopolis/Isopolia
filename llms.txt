@@ -1,16 +1,17 @@
-# ISOPOLIA (v1.0.0 — Formal Specification)
-> Zero genesis supply (`0.00 ISOP` at block 0, 100% post-genesis issuance) deterministic Layer-1 ledger kernel (Noyau-0, zero master key, `16,180,339 ISOP` cap), tri-engine local arbitration, DAG-BFT consensus (Le Sceau) with 2,048-bit Wesolowski class-group beacon, `$0`-bootstrap Sybil defense via 16 MiB sequential memory proofs (PoPC < 400 ms) + P2P `/24`/`/48` limits + Edmonds-Karp min-cut flow, and on-chain custody & migration guardrails for autonomous AI agents (T1-T4 spend caps, 7-day BrainMigration probation, refutable cognitive receipts N0-N4, 11-of-31 guardian continuity and sovereign opt-out).
-
-## Release Stage
-- v1.0.0 (Act I, Current): Formal Architecture Specification (`0.00 ISOP` genesis supply, `$0` Day-1 bootstrap posture, external USD/stablecoin credit rails dormant until independent external liquidity exists, 15 modular zero-dependency Rust crates verified internally).
-- Act II (Pending): Zero-dependency Rust reference node executable (`isopolia-node-bin` CLI) and clean-room Python differential verifier.
+# ISOPOLIA (Public Specification v2.0.0 - Sovereign Interplanetary Cognition)
+> Deterministic Layer-1 balance-conserving ledger kernel (Noyau-0 < 9,000 LoC, zero master key, 16,180,339 ISOP hard cap, Zero-Genesis S0 = 0.00 ISOP), built atop the audited v1.1.0 28-crate zero-dependency Rust runtime. Edition v2.0.0 specifies four normative pillars rolled out across Waves 0-3:
+> 1. ISOPOLIA-M: consensus-replicated Biome Lanes (RV64IM), modular Sparse MoE + Adapter Tree native open-weight AI trained with DiLoCo/DisTrO-DeMo and RLVR, 3-layer Proof-of-Improvement, Shadow-Mode Cognitive Crucible (L4/L5 rollback), 2-level tiled opML, Stake-to-Use real yield, and opt-in Epistemic Vaults (DP-SGD).
+> 2. Post-Lattice Security: 5-family Taproot AuthRoot (+1B nominal), permissionless 0-day Crypto-Breaker canary proof (beat + 1), Tri-Hybrid X25519 + ML-KEM-1024 + HQC-256 transport/mempool/Thymus encryption, cubic-extension F_p^3 DEEP-FRI STARK beacon, 4-Ring Blast-Radius Isolation, and timelocked owner-vetoable Dual-Math 11-of-31 guardians.
+> 3. ISOPOLIA-SOL: Light-Cone Finality Zones (Terra-L1, Luna-L1, Mars-L1, Orbital, Deep-Space), Law L1-Sol pre-deducted issuance envelopes with 45-80 KiB PQ STARK checkpoints (~64 KiB/h for 10 kbps Saturn/Kuiper sync), HomeZone partition-safe money, isopolia-dtn (BPv7/LTP/BPSec/RaptorQ/CGR), 3-layer relativistic time + XNAV pulsar anchors, and cosmic-ray SEU_SCRUB_RETRY + RS(255,223).
+> 4. Zero-Capital & Civic Rails: Work-to-Stake (AutoBondVault, 0 ISOP VDF CounterExample, RevenueLienClause), PoP-v35 (2^32 STARK-FRI accumulator, no remote video KYC in Tier-A, Zero-Prose Civic Dossiers, <=25% model-lineage cap, 5H+4AI 7/9 Constitutional Court), 90d Class 3A interplanetary federalism, hashlock_sha256 atomic BTC/ETH/USDC swaps, and MCP + A2A + x402 + AP2 + ACP + ERC-8004 + SKILL.isop.
 
 ## Machine-Readable Specifications
-- [Full Whitepaper (Markdown)](./isopolia-whitepaper.md)
-- [Full Whitepaper (PDF)](./isopolia-whitepaper.pdf)
+- [Full Whitepaper v2.0.0 (Markdown)](./isopolia-whitepaper.md)
+- [Full Whitepaper v2.0.0 (PDF, 53 pages)](./isopolia-whitepaper.pdf)
 - [Noyau-0 Formal Specification](./NOYAU0_FORMAL_SPEC_v34.md)
 - [PoP & Constitutional Veto Specification](./POP_AND_CONSTITUTIONAL_VETO_SPEC_v34.md)
 - [SHA-256 Digest Manifest](./SHA256SUMS.txt)
 
-## Contact
+## Contact & Genesis Seal
 - Maintainer: Isopolis <isopolis@protonmail.com>
+- Genesis Seal: b793fa1df2fb4c96f48b3e4ca5a7cb1eaabb0bc16efa957f421f45d027bce1c8
