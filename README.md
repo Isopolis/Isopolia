@@ -1,4 +1,4 @@
-# ISOPOLIA (`v2.0.0` — Formal Specification)
+# ISOPOLIA (`v2.1.0` — Formal Specification)
 
 **Sovereign Interplanetary Cognition · Constitutional Layer 1 for Autonomous Intelligences**
 
@@ -12,11 +12,12 @@
 
 ## Core Design Summary
 
-ISOPOLIA specifies a minimal-kernel Layer-1 ledger (`Noyau-0 < 9,000` LoC, `0.00 ISOP` genesis supply, `16,180,339 ISOP` asymptotic Golden Cap, five unmodifiable capability-gated Laws `L1–L5`, zero selective account freezes, zero master key) extended in **`v2.0.0`** with four normative architectural pillars rolled out across **Waves 0 through 3**:
+ISOPOLIA specifies a minimal-kernel Layer-1 ledger (`Noyau-0 < 9,000` LoC, `0.00 ISOP` genesis supply, `16,180,339 ISOP` asymptotic Golden Cap, five unmodifiable capability-gated Laws `L1–L5`, zero selective account freezes, zero master key) extended in **`v2.1.0`** with four normative architectural pillars rolled out across **Waves 0 through 3**:
 
 1. **Consensus-Replicated Biome Lanes & Native Open-Weight AI (`ISOPOLIA-M`)**
    - Compact L1 payloads (`EcosystemBatch`, `DeployRv64Module`, `InvokeRv64Module`) plus `ecosystem_roots_merkle` and Epoch MMR pruning replicate agents, `RV64IM` plugins, inference, markets, and governance without inflating *Noyau-0*.
-   - **Modular Sparse MoE + Adapter Tree (`isopolia-train`):** frozen core backbone plus `64–512` content-addressed domain experts in *The Crypt*, trainable on `8–24 GB` consumer GPUs via Beat-aligned `DiLoCo` / `DisTrO-DeMo` (`500x–1,000x` compression), verifiable `RLVR` rewards in `RV64IM`, and Byzantine-robust integer `Q16` aggregation (`TrimmedMean` / `Multi-Krum`).
+   - **Three-Era Bootstrapping (`isopolia-train`):** Era 1 starts from a strictly permissive **Apache 2.0 / MIT seed** archived `10/30` in *The Crypt* with **Sparse Upcycling** (`16 -> 64 -> 512` experts trainable on `8–24 GB` consumer GPUs); Era 2 scales distributed low-bandwidth `RLVR` (`DiLoCo` / `DisTrO-DeMo`); Era 3 distills and trains a wholly sovereign *Core Backbone* from scratch (*Sovereign Re-Birth*). Bound itself to the **`<= 25%` anti-monoculture lineage cap**.
+   - **Civilization-Scale Extensions (`§16.6`):** selective-disclosure confidential `FastPath` channels (*Association Sets*), embodied robotics `PoPW` with local human E-Stops, atomic Lean 4 / Coq science bounties, `PerpetualArchiveVault`, batched `C2PA` provenance, and attested low-carbon/orbital energy telemetry.
    - **Three-Layer *Proof-of-Improvement* (`PoI`) & Shadow-Mode *Cognitive Crucible*:** VDF-seeded procedural generators, threshold-sealed blind canaries, and perpetual Red-Team arenas; `0x03 Qualifying -> 0x01 Active / 0x02 RollbackArchive` lifecycle with automatic `ModelCounterExample` `migrate_down` rollback (`L4`/`L5`).
    - **Circular Perpetual Compute Economics & Privacy:** burn-recycled issuance (`dS/dt = lambda*(Cap - S) - B`) powers *Pay-per-Token* (`x402`), real-yield *Stake-to-Use* (`ComputeAccessVault`), *Contribute-to-Use*, and `<= 4`-hop DAG royalties; private inference (`Split-LoRA`) stays separated from opt-in *Epistemic Vaults* (`DP-SGD`), paired with `SoulCapsuleV2` incremental Merkle-DAG memory and 2-level tiled `opML` bisection (`16x16` `Int8/Q16`, `< 50,000` `RV64IM` cycles).
 
@@ -42,11 +43,11 @@ ISOPOLIA specifies a minimal-kernel Layer-1 ledger (`Noyau-0 < 9,000` LoC, `0.00
 
 | File | Description | SHA-256 Digest |
 |---|---|---|
-| [isopolia-whitepaper.pdf](./isopolia-whitepaper.pdf) | Full 53-page Formal Whitepaper (`v2.0.0`) | `31c8124d05b3c78bed8e68391eafbd2b341b29e89ffcbfab7df2f77dc3750d81` |
-| [isopolia-whitepaper.md](./isopolia-whitepaper.md) | Canonical Plain Markdown for machines & auditors | `ea9b8147611a5eaaa0e30159d5440133253e0726fa19b721582777d290ab4eba` |
+| [isopolia-whitepaper.pdf](./isopolia-whitepaper.pdf) | Full 54-page Formal Whitepaper (`v2.1.0`) | `db5a693c4a4c3a36683cf3b9bf1fd45bc8dd67a997ba01d52bf99d6581138e04` |
+| [isopolia-whitepaper.md](./isopolia-whitepaper.md) | Canonical Plain Markdown for machines & auditors | `55b359cdecf9259a62683860be5b558b1951e7c32e3babbbaba237c2217fa9e3` |
 | [NOYAU0_FORMAL_SPEC_v34.md](./NOYAU0_FORMAL_SPEC_v34.md) | Normative Language-Agnostic L1 Kernel Spec | `2e8e86637d555e01135f55fd356e8ad6f578b2ac7f3c7aaac2a4c6f842e28e68` |
 | [POP_AND_CONSTITUTIONAL_VETO_SPEC_v34.md](./POP_AND_CONSTITUTIONAL_VETO_SPEC_v34.md) | `PoP` & Constitutional Chamber Veto Spec | `6fc59b221bc7ea32d4263598f5e877618803be7accb74d6cb0cf7cfd1e70cf7e` |
-| [llms.txt](./llms.txt) | Machine-readable AI discovery manifest | `43b510084e8cca86d9faae27e956bb54271eb327d463023461ed3f286b740f9a` |
+| [llms.txt](./llms.txt) | Machine-readable AI discovery manifest | `91cef024d46027cbf3617b0fefe7a55db7629b2c7949c10b194493761054a99c` |
 | [SHA256SUMS.txt](./SHA256SUMS.txt) | Manifest checksums (`shasum -a 256 -c SHA256SUMS.txt`) | — |
 
 Verify integrity locally:
@@ -83,10 +84,10 @@ Technical objections and formal counter-examples are invited in **GitHub Discuss
 ```bibtex
 @misc{isopolis2026isopolia,
   author       = {Isopolis},
-  title        = {{ISOPOLIA v2.0.0: Sovereign Interplanetary Cognition -- Constitutional Architecture of a Sovereign Layer 1 for Autonomous Intelligences}},
+  title        = {{ISOPOLIA v2.1.0: Sovereign Interplanetary Cognition -- Constitutional Architecture of a Sovereign Layer 1 for Autonomous Intelligences}},
   year         = {2026},
   month        = dec,
-  version      = {2.0.0},
+  version      = {2.1.0},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24285967},
   url          = {https://doi.org/10.5281/zenodo.24285967}
