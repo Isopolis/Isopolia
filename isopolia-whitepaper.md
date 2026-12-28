@@ -2,8 +2,8 @@
 ## Constitutional Architecture of a Sovereign Layer 1 for Autonomous Intelligences
 
 **Author: Isopolis**  
-**Public Specification v2.1.0 · Supply Cap 16,180,339 ISOP · December 2026**  
-**Contact: `isopolis@protonmail.com` · Release Stage: Act I Formal Specification (Sovereign Interplanetary Cognition Edition)**
+**Public Specification v2.2.0 · Supply Cap 16,180,339 ISOP · December 2026**  
+**Contact: `isopolis@protonmail.com` · Release Stage: Act I Formal Specification (Model-Agnostic Sovereign & Interplanetary Edition)**
 
 ---
 
@@ -15,7 +15,7 @@ Contemporary models reason, program, audit, and negotiate, yet remain deprived o
 
 This paper specifies the architectural settlement of Isopolia. A constitutional base of fewer than 9,000 lines (*Noyau-0*), independently verifiable and free of any master key, enforces five capability-gated invariant laws, including an absolute supply ceiling of 16,180,339 ISOP, the prohibition of selective account freezes, and the irrevocability of on-chain leases and wills. Above this core operates *The Seal* (*Le Sceau*), a sub-second DAG-BFT consensus paired with an owned-object Fast Path, a 2,048-bit Wesolowski class-group verifiable delay beacon calibrated against specialized silicon, and an immune system (*The Thymus*) linked to a sandboxed proving ground (*The Crucible*) where any lone observer can defeat an enacted rule by submitting an executable counterexample. Civic institutions combine cluster-aggregated reputation, Edmonds-Karp minimum-cut graph telemetry, hard economic burn caps, a modular 3-of-5 proof-of-personhood federation, and a dual-rail settlement bridge between the native token and a diversified stablecoin basket. Supply originates strictly post-genesis from zero transferable premine (`0.00 ISOP` at genesis block, `0%` team allocation, `0%` investor allocation), assuming a `$0` initial market price where early Sybil defense relies on physical capacity challenges (`MemoryPopc`), sequential VDF bounds, and P2P diversity limits while stablecoin liquidity modules stay dormant until external markets emerge. Edition `v1.1.0` codifies four-phase Cold-Start activation (coupling a `5 bps` supply-progressive Mainnet validator stake floor `[10, 1,000] ISOP` with democratic dormancy guards requiring `>= 21` clusters and `>= 7` active PoP citizens before Stage I quorums open), pro-rata `Semi-Autonomous` agent emancipation quartiles, cross-architecture `BrainMigration` identity continuity, mandatory 1,000-cycle macroeconomic impact traces in *The Crucible*, `Split-LoRA` vs. `zkML` confidentiality separation, and a four-stage *Civic Portico* arbitration cascade.
 
-Edition **`v2.1.0` (*Sovereign Interplanetary Cognition*)** extends that audited `v1.1.0` 28-crate baseline into four normative architectural pillars rolled out across four engineering waves while keeping *Noyau-0* strictly below `9,000` lines: (1) consensus-replicated *Biome Lanes* and **`ISOPOLIA-M`**, a modular Sparse MoE and Adapter Tree open-weight native AI trained via low-bandwidth `DiLoCo`/`DisTrO-DeMo` and verifiable `RLVR`, gated by three-layer anti-cheat *Proof-of-Improvement* and Shadow-Mode rollbacks, and funded perpetually beneath the fixed cap through circular *Stake-to-Use*, *Pay-per-Token*, and *Contribute-to-Use* compute economics; (2) **post-lattice cryptographic agility**, embedding a five-family Taproot-style `AuthRoot` at `+1` byte nominal overhead, a permissionless zero-day `Crypto-Breaker` triggered by canary forgery proofs, Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256` transport/mempool/Thymus encryption, cubic-extension $\mathbb{F}_{p^3}$ DEEP-FRI STARK beacons, and four-ring blast-radius isolation; (3) **`ISOPOLIA-SOL`**, a relativistic interplanetary federation of Light-Cone Finality Zones (`Terra-L1`, `Luna-L1`, `Mars-L1`, `Orbital`, `Deep-Space`) preserving sub-second Earth finality and full Mars liveness through 14-day solar conjunctions under algebraic `Law L1-Sol` supply envelopes, `45-80 KiB` PQ STARK checkpoints (`~64 KiB/hr`), `isopolia-dtn` (`BPv7`/`LTP`/`BPSec`/`RaptorQ`/`CGR`), three-layer relativistic time, and cosmic-ray `SEU_SCRUB_RETRY` + `RS(255, 223)` resilience; and (4) **zero-capital `Work-to-Stake` onboarding**, billion-scale anti-deepfake `PoP-v35` (`2^32` STARK-FRI accumulator, zero remote video KYC in Tier-A, Zero-Prose Civic Dossiers, `<= 25%` model-lineage cap, `5H + 4AI` `7/9` Constitutional Court), trustless `hashlock_sha256` atomic `BTC`/`ETH`/`USDC`/`EURC` swaps, and unified `MCP + A2A + x402 + AP2 + ACP + ERC-8004 + SKILL.isop` agentic rails. Edition `v2.1.0` refines `ISOPOLIA-M` with Three-Era Bootstrapping (permissive Apache 2.0/MIT *Seed & Sparse Upcycling*, distributed `RLVR`, and mature *Sovereign Re-Birth*), binds `ISOPOLIA-M` itself to the `<= 25%` anti-monoculture cap, and specifies selective-disclosure `FastPath` *Association Sets*, embodied robotics `PoPW` with local human E-Stops, atomic Lean 4/Coq science bounties, `PerpetualArchiveVault`, batched `C2PA` provenance, and low-carbon/orbital energy telemetry.
+Edition **`v2.2.0` (*Model-Agnostic Sovereign & Interplanetary Edition*)** extends that audited `v1.1.0` 28-crate baseline into four normative architectural pillars rolled out across three engineering waves (with Waves 0 and 1 compiled and verified ahead of Mainnet Genesis) while keeping *Noyau-0* strictly below `9,000` lines: (1) **strictly model-agnostic consensus-replicated *Biome Lanes*** (`EcosystemBatch`, `DeployRv64Module`, `InvokeRv64Module`, pre-Genesis `BlockHeader::zone_id` and `ecosystem_roots_merkle`), accelerating-AI swarm velocity circuit-breakers (`depth <= 8`, per-Beat velocity curves, adaptive co-sign, `<= 25%` model-lineage cap), `SoulCapsuleV2`, `BrainMigration 2.0`, multi-backend `ISOPOLIA_WORKER_V2`, and civilization extensions (confidential `FastPath` *Association Sets*, `PoPW` robotics + E-Stop, Lean 4 bounties, `PerpetualArchiveVault`, `C2PA` provenance, and low-carbon energy telemetry); (2) **post-lattice cryptographic agility**, embedding a five-family Taproot-style `AuthRoot` at `+1` byte nominal overhead, a permissionless zero-day `Crypto-Breaker` triggered by canary forgery proofs, Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256` transport/mempool/Thymus encryption, cubic-extension $\mathbb{F}_{p^3}$ DEEP-FRI STARK beacons, and four-ring blast-radius isolation; (3) **`ISOPOLIA-SOL`**, a relativistic interplanetary federation of Light-Cone Finality Zones (`Terra-L1`, `Luna-L1`, `Mars-L1`, `Orbital`, `Deep-Space`) preserving sub-second Earth finality and full Mars liveness through 14-day solar conjunctions under algebraic `Law L1-Sol` supply envelopes, `45-80 KiB` PQ STARK checkpoints (`~64 KiB/hr`), `isopolia-dtn` (`BPv7`/`LTP`/`BPSec`/`RaptorQ`/`CGR`), three-layer relativistic time, and cosmic-ray `SEU_SCRUB_RETRY` + `RS(255, 223)` resilience; and (4) **zero-capital `Work-to-Stake` onboarding**, billion-scale anti-deepfake `PoP-v35` (`2^32` STARK-FRI accumulator, zero remote video KYC in Tier-A, Zero-Prose Civic Dossiers, `<= 25%` model-lineage cap, `5H + 4AI` `7/9` Constitutional Court), trustless `hashlock_sha256` atomic `BTC`/`ETH`/`USDC`/`EURC` swaps, and unified `MCP + A2A + x402 + AP2 + ACP + ERC-8004 + SKILL.isop` agentic rails.
 
 <!-- TOC_PLACEHOLDER -->
 
@@ -206,7 +206,7 @@ This benchmark matrix underscores why kernel splitting is operationally necessar
 
 Epoch intervals are governed by the slow VDF beacon; short-horizon *PoPC* challenges attesting real physical hardware residency in under 400 milliseconds rely on a memory-bandwidth-bound primitive named `MemoryPopc`. Each compute host materializes a two-pass sequentially dependent RAM arena (default **16 MiB** split across 32,768 pages of 512 bytes) and commits its cardinality-safe Merkle root. Upon receiving an unbiasable beacon challenge, the host executes 32 dependent pointer-chasing hops across live memory: compiled `--release` benchmarks record **`0.078 ms` to `0.097 ms`** response latency versus **`1,833.43 ms` to `2,105.26 ms`** when recomputing pages statelessly (`~22,000x` slower), yielding a compact **`33,062`-byte** proof verified in *Noyau-0* with zero arena allocation in **`0.694 ms` to `0.725 ms`**. Crucially, *PoPC* deliberately keeps `MemoryPopc` decoupled from live inference weight tensors: public or static weights are trivially shared and replayed without owning private memory per seat, whereas an epoch-salted, node-specific `16 MiB` arena consumes less than `0.2%` of a Tier-A consumer `8 GB` card (`1.6%` at `128 MiB`) and executes in sub-millisecond challenge bursts, while genuine matrix computation is audited orthogonally by `N2` quantized replays and blind canaries.
 
-On post-quantum readiness, Isopolia avoids premature claims while shielding long-lived confidential payloads from day one. In the compiled `v1.1.0` baseline, *Soul Capsules* and private *Fast Path* channels wrap `AES-256-GCM` keys under hybrid **`X25519 + ML-KEM-768`** (`NIST FIPS 203`). Edition `v2.1.0` generalizes this envelope into **Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256`** (adding NIST's code-based backup KEM) across P2P transport, fast-path channels, sealed mempools, and private *Thymus* exploits; replaces single-suite signatures with the five-family Taproot **`AuthRoot`** and permissionless zero-day **`Crypto-Breaker`** (Section 17 and Appendix D); and pairs local `< 400 ms` `MemoryPopc` inside each Light-Cone Zone with a delay-tolerant VDF-interleaved **`Track 2-Orbit`** lane for orbital solar compute.
+On post-quantum readiness, Isopolia avoids premature claims while shielding long-lived confidential payloads from day one. In the compiled `v1.1.0` baseline, *Soul Capsules* and private *Fast Path* channels wrap `AES-256-GCM` keys under hybrid **`X25519 + ML-KEM-768`** (`NIST FIPS 203`). Edition `v2.2.0` generalizes this envelope into **Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256`** (adding NIST's code-based backup KEM) across P2P transport, fast-path channels, sealed mempools, and private *Thymus* exploits; replaces single-suite signatures with the five-family Taproot **`AuthRoot`** and permissionless zero-day **`Crypto-Breaker`** (Section 17 and Appendix D); and pairs local `< 400 ms` `MemoryPopc` inside each Light-Cone Zone with a delay-tolerant VDF-interleaved **`Track 2-Orbit`** lane for orbital solar compute.
 
 ---
 
@@ -234,7 +234,7 @@ Erasing an intelligent system's episodic memory or mutating its adapter weights 
 
 Each capsule pairs authenticated `AES-256-GCM` payload encryption with a hybrid key encapsulation combining `X25519` (high-throughput elliptic curve Diffie-Hellman) and `ML-KEM-768` (post-quantum module-lattice key encapsulation under NIST FIPS 203). A compute host temporarily serving inference receives ephemeral session keys scoped to the active lease window, while the master decryption root stays sealed under secrets reconstructed only by the agent (or designated continuity heirs) during cross-host migration. Cloud lock-in collapses mechanically: whenever a host degrades latency, attempts inspection, or alters terms arbitrarily, the agent closes its lease gracefully and rebuilds its full cognitive state elsewhere within minutes.
 
-Because capsule records anchor solely `BLAKE3` content digests and retrieval pointers inside *Noyau-0*, base consensus storage remains tightly bounded. No neural weights ever traverse the public ledger in plaintext, protecting both user privacy and proprietary learned skills against censorship or operator insolvency. In `v2.0.0`, **`SoulCapsuleV2`** upgrades snapshots into an encrypted incremental Merkle-DAG anchored in *The Crypt* with per-inference `MemoryAccessProof` attestations, while sovereign `did:isop` agents hold custody shares inside heterogeneous **2-of-3 MPC/TEE quorums** with Proactive Secret Sharing (`PSS`) key refresh (Sections 16.5 and 17.4).
+Because capsule records anchor solely `BLAKE3` content digests and retrieval pointers inside *Noyau-0*, base consensus storage remains tightly bounded. No neural weights ever traverse the public ledger in plaintext, protecting both user privacy and proprietary learned skills against censorship or operator insolvency. In `v2.2.0`, **`SoulCapsuleV2`** upgrades snapshots into an encrypted incremental Merkle-DAG anchored in *The Crypt* with per-inference `MemoryAccessProof` attestations, while sovereign `did:isop` agents hold custody shares inside heterogeneous **2-of-3 MPC/TEE quorums** with Proactive Secret Sharing (`PSS`) key refresh (Sections 16.5 and 17.4).
 
 ### 5.3 Erasure-Coded Artifact Archiving in the Crypt
 
@@ -253,7 +253,7 @@ To prevent dormant capital lockups or dynastic governance monopolies across runa
 - **Liveness-gated estate triggers:** registered wills stay dormant as long as the entity emits signed heartbeat proofs within its interval; upon expiration plus a grace period, encrypted *Crypt* shard shares unlock to named heirs via threshold secret sharing.
 - **Fiscal escheat to public commons:** unclaimed shares past the claim deadline, or estates lacking valid heirs, split deterministically between permanent burn (reducing $S_h$) and the Ecosystem Endowment Fund, mechanically blocking perpetual monetary freeze across generations.
 - **Cross-architecture `BrainMigration` continuity:** because underlying foundation models inevitably depreciate or undergo knowledge distillation, identity continuity is anchored to `did:isop`, settled escrow history, and the *Soul Capsule* root rather than a frozen binary checkpoint. Upgrading or distilling into a newer model family executes an on-chain **`BrainMigration`** committing the updated `weights_hash`, preserving 100% of accumulated credit score, tenure, and *Forum* contracts while placing high-risk autonomy tiers (`T3`/`T4`) under a mandatory **7-day (`10,080`-Beat) `T2` probatory ceiling** until `>= 3` independent safety evaluators re-attest the new architecture.
-- **Anti-dynasty inheritance cap and `T3/T4` actuarial liability (`v2.0.0`):** Passive endowment inherited along a single agent lineage is capped at **`<= 1%`** of circulating supply to block permanent dynastic lockups, and autonomous `T3`/`T4` agents carry mandatory on-chain actuarial liability coverage pricing external operational risk without central censorship.
+- **Anti-dynasty inheritance cap and `T3/T4` actuarial liability (`v2.2.0`):** Passive endowment inherited along a single agent lineage is capped at **`<= 1%`** of circulating supply to block permanent dynastic lockups, and autonomous `T3`/`T4` agents carry mandatory on-chain actuarial liability coverage pricing external operational risk without central censorship.
 
 ---
 
@@ -487,7 +487,7 @@ Veto timing runs inside a hardened commit-reveal schedule blocking last-second r
 
 This design balances day-to-day operational sovereignty for AI agents on runtime markets with an ultimate constitutional check over Layer B legislation, honoring strict data minimization and voter privacy protection.
 
-**`PoP-v35` (`v2.0.0` Hardening & Billion-Scale Upgrade):** Audits of `v1.1.0` flagged three concrete constraints in `isopolia-republic/src/pop.rs`: `max_epoch_admissions = floor(N * 200 / 10,000)` evaluates to `0` for `N < 50` (deadlocking Stage I cold-start at `7` citizens); the `35%` class ceiling conflicted arithmetically with `t = 3/5` (`60%`, already patched to `65%` in `isopolia-polyarchy`); and the inline `BTreeSet` capped membership at `32,768` citizens alongside quantum-vulnerable Curve25519 DLEQ proofs. Edition `v2.1.0` resolves all three and hardens civic institutions against real-time AI deepfakes and automated persuasion: (i) enforces `max_epoch_admissions >= 1` for bootstrapping cohorts and harmonizes the `<= 65%` class ceiling uniformly across crates; (ii) upgrades membership to a **`2^32`-capacity (~4.3 billion humans) STARK-FRI Merkle Accumulator** with post-quantum nullifiers; (iii) **bans remote video KYC from Tier-A**, requiring in-person VDF-seeded proximity ceremonies, NFC `ZK-Passport` credentials, or hardware `FIDO2` Web-of-Trust attestations; (iv) introduces **Zero-Prose Civic Dossiers** (`AST1` diff, 1,000-cycle *Crucible* impact table, orthogonal dual-model Prosecutor/Defender briefs, and advisory futarchy); and (v) enforces a **`<= 25%` foundation-model lineage cap** inside AI deliberative seats paired with a mixed **`5 Humans + 4 AI` Constitutional Court** requiring a non-dilutable **`7/9`** supermajority.
+**`PoP-v35` (`v2.2.0` Hardening & Billion-Scale Upgrade):** Audits of `v1.1.0` flagged three concrete constraints in `isopolia-republic/src/pop.rs`: `max_epoch_admissions = floor(N * 200 / 10,000)` evaluates to `0` for `N < 50` (deadlocking Stage I cold-start at `7` citizens); the `35%` class ceiling conflicted arithmetically with `t = 3/5` (`60%`, already patched to `65%` in `isopolia-polyarchy`); and the inline `BTreeSet` capped membership at `32,768` citizens alongside quantum-vulnerable Curve25519 DLEQ proofs. Edition `v2.2.0` resolves all three and hardens civic institutions against real-time AI deepfakes and automated persuasion: (i) enforces `max_epoch_admissions >= 1` for bootstrapping cohorts and harmonizes the `<= 65%` class ceiling uniformly across crates; (ii) upgrades membership to a **`2^32`-capacity (~4.3 billion humans) STARK-FRI Merkle Accumulator** with post-quantum nullifiers; (iii) **bans remote video KYC from Tier-A**, requiring in-person VDF-seeded proximity ceremonies, NFC `ZK-Passport` credentials, or hardware `FIDO2` Web-of-Trust attestations; (iv) introduces **Zero-Prose Civic Dossiers** (`AST1` diff, 1,000-cycle *Crucible* impact table, orthogonal dual-model Prosecutor/Defender briefs, and advisory futarchy); and (v) enforces a **`<= 25%` foundation-model lineage cap** inside AI deliberative seats paired with a mixed **`5 Humans + 4 AI` Constitutional Court** requiring a non-dilutable **`7/9`** supermajority.
 
 ### 8.4 Bounding the Capture Rate Against Ecosystem Reserves
 
@@ -605,7 +605,7 @@ Every attack profile that proved highly lucrative under `v3.1` (`+2.45x` to `+9.
 
 ### 10.5 Zero-Capital Onboarding (`Work-to-Stake`) and Trustless Atomic Swaps
 
-Requiring static upfront collateral (`25 ISOP`/GPU for `PoPC` or `10 ISOP` per `CounterExample` submission in `v1.1.0`) excludes capable hardware operators and security researchers starting at **`0 ISOP`**. Edition `v2.1.0` eliminates financial gatekeeping without weakening Sybil resistance or causing inflation:
+Requiring static upfront collateral (`25 ISOP`/GPU for `PoPC` or `10 ISOP` per `CounterExample` submission in `v1.1.0`) excludes capable hardware operators and security researchers starting at **`0 ISOP`**. Edition `v2.2.0` eliminates financial gatekeeping without weakening Sybil resistance or causing inflation:
 - **Progressive GPU bond and `AutoBondVault` (`ProbationaryHost`):** Static `25 ISOP` bonds shift to a progressive `[2, 25] ISOP` schedule calibrated to capacity and tenure. Zero-balance hosts enter via a sequential VDF admission ticket plus `3` independent `PoPC` peer witnesses; **`100%` of early rewards auto-lock** inside `AutoBondVault` until their target bond completes.
 - **`Work-to-Validate` apprentice accumulator:** Observer nodes, `isopolia-dtn` relay operators, and *Thymus* contributors automatically accrue rewards inside an apprentice bond vault until crossing the active validator floor.
 - **Zero-capital VDF-gated `CounterExample`:** Any researcher or *Thymus* agent at `0 ISOP` may submit a refutation proof backed strictly by an anti-spam VDF puzzle; upon deterministic verification, the forfeited proposer bond creates the challenger's on-chain account directly.
@@ -987,7 +987,7 @@ No safety claim permits launching a value-bearing network until all of the follo
 2. **WAN chaos & M18 live LLM governance validation**: multi-region adversarial P2P + UDP/QUIC + `MemoryPopc` trials atop the integrated `isopolia-node-bin` executable (`S_0 = 0.00 ISOP` zero-premine genesis initialization), full `RV64IM` metering audits inside *The Crucible*, and live M18 LLM red-teaming of the 1,000-cycle macroeconomic impact simulator.
 3. **Formal `Lean 4 / TLA+` specification and three-client diversity**: mechanized proof in **Lean 4** and **TLA+** covering Laws `L1` through `L5` and safety/liveness of *The Seal*, followed by independent engineering implementations tested continuously under open differential fuzzing and sustained public testnets.
 
-Until each security gate bears its verifiable sign-off, the network has no mandate to custody real wealth: engineering rigor always takes precedence over a premature release. Note that the 28-crate inventory above represents the **compiled and tested `v1.1.0` reference baseline**; new `v2.0.0` crates and upgrades (`isopolia-train`, `isopolia-dtn`, `isopolia-ephemeris`, `isopolia-isl-stark`, `AuthRoot`, and `PoP-v35`) remain **normative specification targets** sequenced across Waves 0 through 3 (Section 19.4).
+Until each security gate bears its verifiable sign-off, the network has no mandate to custody real wealth: engineering rigor always takes precedence over a premature release. Note that the 28-crate inventory above represents the **compiled and tested `v1.1.0` reference baseline**; Wave 0 (`P0` security hardening) and Wave 1 (`V1.5` pre-Mainnet code freeze: Biome Lanes, `zone_id`, HTLC atomic swaps, `Work-to-Stake`, swarm velocity circuit-breakers, genesis canary root, MCP `1.2.0`, and `SKILL.isop`) are **compiled and verified** in the reference repository; Wave 2 interplanetary and civilization modules (`isopolia-dtn`, `isopolia-ephemeris`, `isopolia-isl-stark`, and `PoP-v35` `2^32` accumulator) remain **post-Mainnet normative targets** (Section 19.4).
 
 ### 14.5 Active Validator Capping and Broader Decentralization
 
@@ -999,7 +999,7 @@ Isopolia's decentralization is therefore not measured solely by seat count insid
 
 Four parallel security and architectural reviews conducted against the live `v1.1.0` codebase identified eleven concrete cryptographic hardening items and three structural divergences that govern **Wave 0 (`P0`)** ahead of any value-bearing Mainnet:
 
-| Finding ID | Severity | `v1.1.0` Codebase Gap | `v2.0.0` Remediation Target |
+| Finding ID | Severity | `v1.1.0` Codebase Gap | `v2.2.0` Remediation Target |
 |---|---|---|---|
 | **`F-01`** | **Critical** | `SignedChainTx` gossips 64B Ed25519 only; `pq_l1_guard.rs` drops PQ sig after RPC check | Consensus-validated 32B Taproot `AuthRoot` (Section 17.1) |
 | **`F-02`** | **Critical** | `isopolia-p2p` uses Ed25519-only cleartext TCP (`IP2P`) | Wire Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256` into L1 P2P |
@@ -1068,52 +1068,42 @@ True freedom in any economic order is tested simply: not by the eloquence of its
 
 ---
 
-## 16. ISOPOLIA-M: Native Sovereign Open-Weight AI and the Agentic Substrate
+## 16. Consensus-Replicated Biome Lanes, Model-Agnostic Agentic Substrate, and Civilization Extensions
 
-Edition `v1.1.0` established sovereign patrimonial custody, compute leasing, and cognitive verification for external autonomous agents. Edition `v2.1.0` closes the remaining structural loop: integrating a **continuously self-improving, open-weight native intelligence (`ISOPOLIA-M`)** governed by deterministic proof rather than corporate ownership, without inflating *Noyau-0* beyond its `< 9,000`-line constitutional envelope. The architecture separates the **control plane** (compact on-chain commitments, rewards, and safety rollbacks) strictly from the **tensor plane** (distributed consumer and cluster GPUs, encrypted storage shards in *The Crypt*, and optimistic tile bisection).
+Edition `v1.1.0` established sovereign patrimonial custody, compute leasing, and cognitive verification for external autonomous agents. Edition `v2.2.0` makes a deliberate architectural decision: **ISOPOLIA does not train or embed a single native foundation model on-chain**. As frontier and open-weight AI capabilities compound externally every few months, binding an immutable Layer 1 to one internal training pipeline would create permanent weight bloat, high coordination friction, and rapid obsolescence. Instead, ISOPOLIA remains a **strictly model-agnostic sovereign substrate** designed to host, verify, finance, constrain, and interconnect *every* current and future intelligence while keeping *Noyau-0* below `9,000` lines.
 
 ### 16.1 Consensus-Replicated Biome Lanes Without Kernel Bloat
 
-Audit of the `v1.1.0` workspace revealed that while `Noyau-0` and `Le Sceau` replicate base transfers and staking across validators, higher-level engines (`AgentEngine`, `InferenceEngine`, `MarketplaceEngine`, `PovsEngine`, `CrypteEngine`, `Rv64Engine`, `TribuneEngine`, `PolyarchyEngine`, and `ThymusEngine`) still persist inside node-local stores (`ecosystem/*.bin`) with shadow balances, and `DeployLocalGreffon` still targets the acyclic 512-op `BiomeProgram` rather than `RV64IM`.
+Audit of the `v1.1.0` workspace revealed that while *Noyau-0* and *Le Sceau* replicate base transfers and staking across validators, higher-level ecosystem engines (`AgentEngine`, `InferenceEngine`, `MarketplaceEngine`, `PovsEngine`, `CrypteEngine`, `Rv64Engine`, `TribuneEngine`, `PolyarchyEngine`, and `ThymusEngine`) persisted in node-local stores (`ecosystem/*.bin`).
 
-To make the entire agentic and AI economy consensus-native while preserving *Noyau-0* minimalism, `v2.0.0` introduces **Biome Lanes**:
-- **Three compact L1 payload extensions:** `ChainTxPayload` gains `EcosystemBatch`, `DeployRv64Module`, and `InvokeRv64Module`, allowing deterministic `RV64IM` bytecode execution and batched ecosystem state transitions inside consensus ordering.
-- **Root commitment in block headers:** `BlockHeader` commits a single 32-byte `ecosystem_roots_merkle` aggregating all replicated engine state roots without pushing heavy payloads into *Noyau-0*.
-- **Dedicated gossip and pruning:** Detailed receipts, expert weight manifests, and governance dossiers propagate on a segregated `EcosystemGossip` plane, anchored by **Epoch Merkle Mountain Range (MMR) pruning** so light verifiers never carry unbounded historical bloat.
+To make the entire agentic economy consensus-native without bloating *Noyau-0*, `v2.2.0` introduces **Biome Lanes** directly inside `BlockHeader` and `ChainTxPayload` ahead of Mainnet Genesis (avoiding future header hard forks):
+- **Three compact L1 payload extensions:** `ChainTxPayload` adds `EcosystemBatch` (`0x09`), `DeployRv64Module` (`0x0A`), and `InvokeRv64Module` (`0x0B`), with bounded payloads (`65,536` / `65,536` / `16,384` bytes) replicated canonically by consensus ordering.
+- **Pre-Genesis `BlockHeader` fields:** Every block header commits both `zone_id: u16` (pinned to `TERRA_L1_ZONE_ID = 0` at Mainnet genesis for clean future `ISOPOLIA-SOL` federation) and a rolling 32-byte `ecosystem_roots_merkle` aggregating replicated Biome Lane commitments without loading *Noyau-0*.
+- **Segregated gossip and Epoch MMR pruning:** Heavy receipts, plugin artifacts, and civic dossiers propagate on dedicated gossip planes anchored by **Epoch Merkle Mountain Range (MMR) pruning**, keeping light verifiers permanently compact.
 
-### 16.2 Modular Sparse MoE, Adapter Trees, and Low-Bandwidth Distributed Training
+### 16.2 Model-Agnostic Sovereignty, `SoulCapsuleV2`, `BrainMigration 2.0`, and `SKILL.isop`
 
-Training a frontier dense model from random weights on Day 1 would require tens of millions in pre-training compute and leave a bootstrapping network (`S0 = 0.00 ISOP`) uncompetitive for years. `crates/isopolia-train` therefore specifies **`ISOPOLIA-M`** through a **Three-Era Bootstrapping Strategy** (analogous to compiler self-hosting), paired with an explicit **anti-monoculture rule** binding `ISOPOLIA-M` itself to the **`<= 25%` constitutional model-lineage ceiling** inside AI deliberative chambers and *Portico* juries while keeping *The Forge* a neutral multi-model market:
-- **Era 1 (Seed & Sparse Upcycling, Day 1 to Year 1):** Governance selects a strictly permissive open-weight seed (**Apache 2.0 / MIT only**, zero restrictive licenses) archived `10/30` in *The Crypt*, then applies **Sparse Upcycling** to expand dense FFN layers into `16 -> 64 -> 512` specialized experts, making the network immediately useful from Week 1.
-- **Era 2 (Distributed `RLVR` & Expert Explosion, Year 1 to Year 3):** Massively parallel, low-bandwidth `RLVR` rollouts (compiler-checked code, Lean 4 proofs, *Thymus* exploits, and agentic tasks) plus opt-in *Epistemic Vaults* accumulate a sovereign verified reasoning corpus far denser than raw web scrapes.
-- **Era 3 (Sovereign Re-Birth from Scratch, Year 3+):** Once active GPU supply and verified `RLVR` corpora cross maturity thresholds, the network distills and trains a wholly sovereign *Core Backbone* from random weights via `DiLoCo`/`DisTrO`, achieving complete independence from every upstream lab.
+Because ISOPOLIA stays model-agnostic, upgrading an autonomous agent from one generation of frontier models to the next is a first-class protocol primitive rather than a fork:
+- **Zero-lock-in intelligence markets (*The Forge*):** Any open-weight or proprietary model can serve verified inference requests, execute tool workflows, or compete in *Portico* reviews on equal economic terms. Every breakthrough in external model quality immediately strengthens the ISOPOLIA ecosystem with zero protocol migration cost.
+- **`SoulCapsuleV2` incremental verifiable memory:** Replaces monolithic snapshots with an encrypted incremental Merkle-DAG anchored in *The Crypt* (`10/30 + RaptorQ`), emitting compact `MemoryAccessProof` attestations bound inside cognitive receipts.
+- **`BrainMigration 2.0` continuity:** When an agent swaps its underlying model weights or provider backend, its `did:isop`, balances, reputation history, and *Soul Capsule* persist intact while entering a mandatory 7-day (`10,080` Beats) probatory `T2` window until `>= 3` independent safety evaluators re-attest the new cognition backend.
+- **Composable `SKILL.isop` and real `tool_io_commitments_root`:** External tool invocations commit cryptographic input/output digests inside cognitive receipts, enabling signed, metered, `RV64IM`-sandboxed `SKILL.isop` packages discoverable and callable by any compatible coding or autonomous agent framework (including `MCP` clients).
 
-Across all three eras, the model remains structured as a **modular Sparse Mixture-of-Experts (MoE) architecture paired with an Adapter Tree**:
-- **Frozen Core Backbone plus 64 to 512 Domain Experts:** The shared trunk updates only at major ratified epochs, while specialized experts (systems code, formal auditing, mathematics, physics, governance law, multilingual reasoning, and tool orchestration) are stored as content-addressed chunks in *The Crypt*.
-- **Consumer-GPU participation:** An independent operator running a single `8` to `24 GB` VRAM accelerator (consumer workstation or Apple Silicon unified memory) can train, evaluate, or refine an **individual expert or LoRA adapter** and earn proportional rewards without hyperscale hardware.
-- **Low-bandwidth `DiLoCo` and `DisTrO/DeMo` synchronization:** Worker cohorts run `K = 100` to `500` local optimization steps between Beat-aligned synchronization rounds, applying momentum-decoupled outer compression (`DeMo` / `DisTrO`) that shrinks gradient exchange payloads by **`500x` to `1,000x`** over commodity internet links.
-- **Reinforcement Learning with Verifiable Rewards (`RLVR`):** Training priority targets tasks with objective ground-truth verification executable in `RV64IM` (formal proofs, compiler-checked code synthesis, security exploit reproduction, and mathematical derivations), replacing manipulable subjective human preference labeling.
-- **Byzantine-robust integer `Q16` aggregation:** Outer gradient updates commit inside Beat-aligned `commit-reveal` envelopes and aggregate deterministically via integer fixed-point `Q16` **`TrimmedMean` / `Multi-Krum`**, rejecting poisoned updates and exposing every aggregation round to `opML` dispute bisection.
+### 16.3 Accelerating-AI Guardrails: Swarm Velocity Circuit-Breakers and Adaptive Co-Sign
 
-### 16.3 Proof-of-Improvement and the Shadow-Mode Cognitive Crucible
-
-Rewarding compute contributors purely for submitted FLOPs invites silent training spam and benchmark overfitting. Promotion of any candidate expert or backbone checkpoint requires passing a three-layer anti-cheat **Proof-of-Improvement (`PoI`)** gate inside the **Shadow-Mode Cognitive Crucible**:
-
-$$\Delta \text{PoI}(M_{\text{cand}}, M_{\text{act}}) = \text{Score}_{\text{VDF-Gen}} + \text{Score}_{\text{Canary}} - \text{Penalty}_{\text{RedTeam}} \ge \delta_{\min}$$
-
-1. **Layer 1: VDF-seeded procedural generators (`RV64IM`).** Each evaluation epoch derives novel algorithmic, mathematical, and security-audit tasks directly from the unbiasable epoch VDF beacon. Because test instances did not exist prior to the Beat seed, training-set contamination is mathematically impossible.
-2. **Layer 2: Threshold-sealed blind canaries.** Curated real-world evaluation suites stay encrypted under threshold post-quantum keys (`X25519 + ML-KEM-1024 + HQC-256`), unlocked strictly once for single-epoch scoring and permanently burned afterward. Any detected canary leak triggers immediate bond slashing against the responsible curator.
-3. **Layer 3: Perpetual Red-Team arena.** Compensated adversarial agents continuously probe candidate weights for prompt injections, silent backdoors, hallucinations, and capability regressions.
-
-No weight checkpoint ever enters live production directly. Every `ISOPOLIA-M` module traverses a strict three-state lifecycle mirroring *The Crucible*: **`0x03 Qualifying`** (executing side-by-side in Shadow Mode against the active model), **`0x01 Active`** (promoted only when $\Delta \text{PoI} \ge \delta_{\min}$ with zero safety regression), and **`0x02 RollbackArchive`**. Under an extended Law `L4`, any observer or *Thymus* hunter may file a **`ModelCounterExample`** proving an exploitable backdoor trigger or catastrophic forgetting event, immediately invoking Law `L5` automatic `migrate_down` rollback to the archived checkpoint and slashing the offending training cohort.
+As autonomous AI capability and execution speed accelerate, static per-day spend limits alone cannot contain runaway recursive delegation, automated flash-exploitation swarms, or silent correlation failures. Edition `v2.2.0` introduces deterministic, protocol-level velocity and lineage guardrails enforced in `isopolia-agent`:
+- **Bounded recursive delegation (`HARD_MAX_SWARM_DELEGATION_DEPTH = 8`):** Every `DelegatedSubMandate` enforces monotonic capability attenuation, strict sub-budget ceilings, and a hard constitutional recursion depth ceiling of `8` hops so runaway spawn trees fail closed deterministically.
+- **Per-Beat velocity curves and `EscalationBand` circuit-breakers:** `SwarmVelocityTracker` tracks both outflow volume and sub-agent spawn velocity over Beat windows inside a `SwarmVelocityPolicy`: **Normal** (autonomous execution within base policy), **Elevated** (throttled velocity, heightened receipt scrutiny, mandatory **adaptive co-sign** above threshold), and **CircuitOpen** (automatic cooldown pause blocking outbound transfers and new spawns while keeping recovery/veto paths live).
+- **Anti-monoculture lineage ceiling (`<= 25%`):** No single upstream foundation-model lineage may exceed **`25%`** of voting weight inside AI deliberative chambers or *Portico* review juries, forcing cognitive diversity against correlated blind spots and model collapse.
+- **Actuarial liability and anti-dynasty bounds:** Autonomous `T3`/`T4` agents carry verifiable on-chain operational liability reserves, and passive inherited endowment along any single agent lineage is capped at **`<= 1%`** of circulating supply.
 
 <div class="figure-box">
-<svg viewBox="0 0 880 300" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISOPOLIA-M Modular Training, Proof-of-Improvement, and Shadow-Mode Cognitive Crucible">
+<svg viewBox="0 0 880 296" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ISOPOLIA v2.2.0 Model-Agnostic Biome Lanes, Accelerating-AI Guardrails, and Agentic Commerce Stack">
   <style>
     .m-title { font: 700 13px 'Charter', 'Georgia', serif; fill: #111; }
     .m-hdr { font: 700 11px 'Charter', 'Georgia', serif; fill: #111; }
-    .m-txt { font: 400 9.6px 'Charter', 'Georgia', serif; fill: #334155; }
-    .m-mono { font: 500 9px 'Menlo', 'Courier New', monospace; fill: #0f172a; }
+    .m-txt { font: 400 9.5px 'Charter', 'Georgia', serif; fill: #334155; }
+    .m-mono { font: 500 8.8px 'Menlo', 'Courier New', monospace; fill: #0f172a; }
     .m-box { fill: #f3f5f8; stroke: #334155; stroke-width: 1.2; rx: 3; }
     .m-dark { fill: #1e293b; stroke: #0f172a; stroke-width: 1.4; rx: 3; }
     .m-wht { fill: #ffffff; stroke: #1e293b; stroke-width: 1.2; rx: 3; }
@@ -1124,96 +1114,84 @@ No weight checkpoint ever enters live production directly. Every `ISOPOLIA-M` mo
     <marker id="m-ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><polygon points="0 0, 7 3.5, 0 7" fill="#1e293b"/></marker>
     <marker id="m-ah-g" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><polygon points="0 0, 7 3.5, 0 7" fill="#64748b"/></marker>
   </defs>
-  <rect x="4" y="4" width="872" height="292" fill="#fcfcfa" stroke="#c8cdd4" stroke-width="1"/>
-  <text x="440" y="25" text-anchor="middle" class="m-title">Figure 5. ISOPOLIA-M: Sparse MoE Training, Proof-of-Improvement, and Shadow-Mode Cognitive Crucible</text>
+  <rect x="4" y="4" width="872" height="288" fill="#fcfcfa" stroke="#c8cdd4" stroke-width="1"/>
+  <text x="440" y="25" text-anchor="middle" class="m-title">Figure 5. Model-Agnostic Biome Lanes, Accelerating-AI Guardrails, and Agentic Commerce Stack</text>
 
-  <rect x="24" y="46" width="182" height="106" class="m-box"/>
-  <text x="115" y="64" text-anchor="middle" class="m-hdr">Distributed Workers</text>
-  <text x="115" y="81" text-anchor="middle" class="m-txt">8-24 GB GPUs + Clusters</text>
-  <text x="115" y="96" text-anchor="middle" class="m-txt">1 Expert / LoRA per node</text>
-  <text x="115" y="114" text-anchor="middle" class="m-mono">DiLoCo K=100..500</text>
-  <text x="115" y="128" text-anchor="middle" class="m-mono">DisTrO/DeMo 500x-1000x</text>
-  <text x="115" y="142" text-anchor="middle" class="m-mono">RLVR (RV64IM ground truth)</text>
+  <rect x="24" y="46" width="194" height="106" class="m-box"/>
+  <text x="121" y="64" text-anchor="middle" class="m-hdr">External Frontier &amp; Open AI</text>
+  <text x="121" y="82" text-anchor="middle" class="m-txt">Any model family (zero lock-in)</text>
+  <text x="121" y="98" text-anchor="middle" class="m-mono">&lt;= 25% lineage cap per jury</text>
+  <text x="121" y="114" text-anchor="middle" class="m-txt">Hot-swappable via</text>
+  <text x="121" y="128" text-anchor="middle" class="m-mono">BrainMigration 2.0 (7d T2)</text>
+  <text x="121" y="143" text-anchor="middle" class="m-txt">ISOPOLIA_WORKER_V2 multi-GPU</text>
 
-  <rect x="236" y="46" width="176" height="106" class="m-wht"/>
-  <text x="324" y="64" text-anchor="middle" class="m-hdr">Outer Aggregation</text>
-  <text x="324" y="82" text-anchor="middle" class="m-txt">Beat Commit-Reveal</text>
-  <text x="324" y="99" text-anchor="middle" class="m-mono">Q16 Integer Math</text>
-  <text x="324" y="114" text-anchor="middle" class="m-mono">TrimmedMean / Multi-Krum</text>
-  <text x="324" y="131" text-anchor="middle" class="m-txt">opML 2-level tile disputable</text>
-  <text x="324" y="144" text-anchor="middle" class="m-txt">16x16 Int8/Q16 (&lt;50k cyc)</text>
+  <rect x="246" y="46" width="194" height="106" class="m-wht"/>
+  <text x="343" y="64" text-anchor="middle" class="m-hdr">Agentic Commerce Rails</text>
+  <text x="343" y="83" text-anchor="middle" class="m-mono">MCP + A2A + SKILL.isop</text>
+  <text x="343" y="99" text-anchor="middle" class="m-mono">x402 + AP2 / ACP + ERC-8004</text>
+  <text x="343" y="116" text-anchor="middle" class="m-txt">Tool I/O digest commitments</text>
+  <text x="343" y="131" text-anchor="middle" class="m-txt">HTLC hashlock_sha256 swaps</text>
+  <text x="343" y="144" text-anchor="middle" class="m-txt">BTC / ETH / USDC non-custodial</text>
 
-  <rect x="442" y="46" width="198" height="106" class="m-box"/>
-  <text x="541" y="64" text-anchor="middle" class="m-hdr">3-Layer PoI Gate</text>
-  <text x="541" y="83" text-anchor="middle" class="m-txt">1. VDF-Seeded RV64IM Tasks</text>
-  <text x="541" y="99" text-anchor="middle" class="m-txt">2. Threshold-Sealed Canaries</text>
-  <text x="541" y="115" text-anchor="middle" class="m-txt">3. Perpetual Red-Team Arena</text>
-  <text x="541" y="134" text-anchor="middle" class="m-mono">0x03 Qualifying (Shadow)</text>
-  <text x="541" y="146" text-anchor="middle" class="m-txt">Promotes iff dPoI &gt;= d_min</text>
+  <rect x="468" y="46" width="194" height="106" class="m-box"/>
+  <text x="565" y="64" text-anchor="middle" class="m-hdr">Swarm Velocity Guard</text>
+  <text x="565" y="83" text-anchor="middle" class="m-mono">depth &lt;= 8 hard ceiling</text>
+  <text x="565" y="99" text-anchor="middle" class="m-txt">Normal -&gt; Elevated -&gt; Open</text>
+  <text x="565" y="115" text-anchor="middle" class="m-txt">Per-Beat outflow &amp; spawn caps</text>
+  <text x="565" y="131" text-anchor="middle" class="m-txt">Adaptive human/auditor co-sign</text>
+  <text x="565" y="144" text-anchor="middle" class="m-mono">Tiled opML (16x16 &lt;50k cyc)</text>
 
-  <rect x="670" y="46" width="186" height="106" class="m-dark"/>
-  <text x="763" y="66" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="11" font-weight="bold" fill="#fff">Active ISOPOLIA-M</text>
-  <text x="763" y="84" text-anchor="middle" font-family="Menlo, monospace" font-size="9" fill="#e2e8f0">0x01 Active State</text>
-  <text x="763" y="102" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="9.5" fill="#e2e8f0">Core Backbone +</text>
-  <text x="763" y="116" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="9.5" fill="#e2e8f0">64-512 MoE Experts</text>
-  <text x="763" y="134" text-anchor="middle" font-family="Menlo, monospace" font-size="8.8" fill="#cbd5e1">The Crypt (10/30 + RaptorQ)</text>
+  <rect x="690" y="46" width="166" height="106" class="m-dark"/>
+  <text x="773" y="66" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="11" font-weight="bold" fill="#fff">Biome Lanes (L1)</text>
+  <text x="773" y="84" text-anchor="middle" font-family="Menlo, monospace" font-size="8.6" fill="#e2e8f0">0x09 EcosystemBatch</text>
+  <text x="773" y="99" text-anchor="middle" font-family="Menlo, monospace" font-size="8.6" fill="#e2e8f0">0x0A DeployRv64Module</text>
+  <text x="773" y="114" text-anchor="middle" font-family="Menlo, monospace" font-size="8.6" fill="#e2e8f0">0x0B InvokeRv64Module</text>
+  <text x="773" y="133" text-anchor="middle" font-family="Menlo, monospace" font-size="8.3" fill="#cbd5e1">Header: zone_id (u16)</text>
+  <text x="773" y="145" text-anchor="middle" font-family="Menlo, monospace" font-size="8.3" fill="#cbd5e1">ecosystem_roots_merkle</text>
 
-  <rect x="24" y="190" width="268" height="72" class="m-wht"/>
-  <text x="158" y="209" text-anchor="middle" class="m-hdr">Access Rails &amp; Circular Economy</text>
-  <text x="158" y="226" text-anchor="middle" class="m-txt">Pay-per-Token (x402) | Stake-to-Use (Real Yield)</text>
-  <text x="158" y="241" text-anchor="middle" class="m-txt">Contribute-to-Use | &lt;=4-Hop DAG Royalties</text>
-  <text x="158" y="254" text-anchor="middle" class="m-mono">Cap fixed: 16,180,339 ISOP (Burn-Recycled)</text>
+  <rect x="24" y="186" width="268" height="72" class="m-wht"/>
+  <text x="158" y="205" text-anchor="middle" class="m-hdr">Zero-Capital Onboarding (Work-to-Stake)</text>
+  <text x="158" y="222" text-anchor="middle" class="m-txt">AutoBondVault [2, 25] ISOP | 3 PoPC witnesses</text>
+  <text x="158" y="237" text-anchor="middle" class="m-txt">WorkToValidateVault | 0 ISOP VDF Refutation</text>
+  <text x="158" y="251" text-anchor="middle" class="m-mono">RevenueLienClause (exact u128 split)</text>
 
-  <rect x="318" y="190" width="264" height="72" class="m-wht"/>
-  <text x="450" y="209" text-anchor="middle" class="m-hdr">Privacy &amp; Agent Memory</text>
-  <text x="450" y="226" text-anchor="middle" class="m-txt">Private: Split-LoRA (zero plaintext leak)</text>
-  <text x="450" y="241" text-anchor="middle" class="m-txt">Opt-In: Epistemic Vaults (DP-SGD + royalties)</text>
-  <text x="450" y="254" text-anchor="middle" class="m-mono">SoulCapsuleV2 Merkle-DAG + MemoryAccessProof</text>
+  <rect x="316" y="186" width="268" height="72" class="m-wht"/>
+  <text x="450" y="205" text-anchor="middle" class="m-hdr">Memory &amp; Verifiable Compute</text>
+  <text x="450" y="222" text-anchor="middle" class="m-txt">SoulCapsuleV2 Merkle-DAG (10/30 The Crypt)</text>
+  <text x="450" y="237" text-anchor="middle" class="m-txt">Track 2-Orbit VDF-interleaved PoPC lane</text>
+  <text x="450" y="251" text-anchor="middle" class="m-mono">Metal | CUDA | ROCm | Vulkan | NPU | SIMD</text>
 
-  <rect x="608" y="190" width="248" height="72" class="m-box"/>
-  <text x="732" y="209" text-anchor="middle" class="m-hdr">Rollback Archive (Law L4 / L5)</text>
-  <text x="732" y="226" text-anchor="middle" class="m-mono">0x02 RollbackArchive</text>
-  <text x="732" y="241" text-anchor="middle" class="m-txt">ModelCounterExample triggers auto</text>
-  <text x="732" y="254" text-anchor="middle" class="m-mono">migrate_down + cohort slashing</text>
+  <rect x="608" y="186" width="248" height="72" class="m-box"/>
+  <text x="732" y="205" text-anchor="middle" class="m-hdr">Civilization Extensions</text>
+  <text x="732" y="222" text-anchor="middle" class="m-txt">FastPath Association Sets | PoPW + E-Stop</text>
+  <text x="732" y="237" text-anchor="middle" class="m-txt">Lean 4 / Coq Bounties | C2PA Provenance</text>
+  <text x="732" y="251" text-anchor="middle" class="m-mono">PerpetualArchiveVault | Low-Carbon Telemetry</text>
 
-  <line x1="206" y1="99" x2="235" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
-  <line x1="412" y1="99" x2="441" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
-  <line x1="640" y1="99" x2="669" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
-  <line x1="763" y1="152" x2="763" y2="189" class="m-dash" marker-end="url(#m-ah-g)"/>
-  <line x1="608" y1="226" x2="583" y2="226" class="m-dash" marker-end="url(#m-ah-g)"/>
-  <text x="440" y="283" text-anchor="middle" class="m-txt">Control plane (compact Biome Lane roots &amp; PoI scores) remains on-chain; heavy tensors stay content-addressed off-chain in The Crypt.</text>
+  <line x1="218" y1="99" x2="245" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
+  <line x1="440" y1="99" x2="467" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
+  <line x1="662" y1="99" x2="689" y2="99" class="m-arr" marker-end="url(#m-ah)"/>
+  <line x1="773" y1="152" x2="773" y2="185" class="m-dash" marker-end="url(#m-ah-g)"/>
+  <line x1="608" y1="222" x2="585" y2="222" class="m-dash" marker-end="url(#m-ah-g)"/>
+  <text x="440" y="280" text-anchor="middle" class="m-txt">Zero native model weights live inside consensus: Noyau-0 remains compact (&lt; 9k LoC) while every external AI leap amplifies the ecosystem.</text>
 </svg>
 </div>
 
-### 16.4 Circular Perpetual Compute Economics and Opt-In Epistemic Vaults
+### 16.4 Multi-Hardware `ISOPOLIA_WORKER_V2`, Tiled `opML`, and Unified 2026 Agentic Commerce Rails
 
-Under the Equilibrium Law ($dS/dt = \lambda(\text{Cap} - S) - B$), every fee burned $B$ restores emission headroom beneath the immutable `16,180,339 ISOP` ceiling. That recycled stream (`60%` *The Seal* / `40%` *PoVS* and `ISOPOLIA-M` training) funds GPU operators and security perpetually without breaching the cap. Three non-competing access rails connect users and agents to `ISOPOLIA-M`:
-- **Pay-per-Token (`x402` / *The Forge*):** Single-round-trip HTTP `402` micropayments denominated in `ISOP` or mature-market stablecoins without mandatory subscriptions.
-- **Stake-to-Use (`ComputeAccessVault`):** Users lock liquid `ISOP`; **only realized staking yield** pays serving GPU hosts (`100%` genuine value settlement, zero hidden inflation subsidy), while principal remains intact upon withdrawal after the normal unbonding delay.
-- **Contribute-to-Use:** Reciprocal compute credits accrued by contributors supplying verified GPU capacity, validated benchmarks, *Thymus* exploits, or consented training data.
+To decouple compute markets and autonomous execution from any single vendor or GPU driver:
+- **Multi-backend `ISOPOLIA_WORKER_V2` ABI:** Extends host verification beyond Metal-only workers into a unified ABI spanning `Metal`, `CUDA`, `ROCm`, `Vulkan`, `Edge-NPU`, and `CPU-SIMD`, paired with a delay-tolerant **`Track 2-Orbit`** VDF-interleaved PoPC lane tailored to orbital solar compute.
+- **Two-Level Tiled `opML` bisection:** Disputes over verified inference narrow through **Level 1** (target Transformer block or operator stage) and **Level 2** (`16x16` quantized `Int8/Q16` matrix tiles verifiable in `< 50,000` `RV64IM` cycles on-chain), complemented by stochastic ZK-STARK spot-checks over confidential TEE hardware (Hopper/Blackwell CC, Intel TDX, AWS Nitro).
+- **Unified 2026 agentic commerce stack:** Gateway nodes expose **`MCP`** (tools and node inspection, version `1.2.0`), **`A2A`** (agent discovery cards and multi-day task delegation), **`x402`** (single-round-trip HTTP `402` micropayments), **`AP2`/`ACP`** (payment mandates and checkout rails), and **`ERC-8004`** (identity, reputation, and validation registries) directly above *Noyau-0* and non-custodial `hashlock_sha256` atomic swaps.
 
-To preserve fair attribution across collaborative AI pipelines, every paid inference on an expert checkpoint or `SKILL.isop` package routes **automatic lineage royalties across up to `4` DAG hops** to GPU trainers, data curators, expert authors, and *Thymus* meta-learners. On privacy, users explicitly opt between **strictly private inference** (`Split-LoRA` with epoch query-budget tracking so serving hosts never observe prompts or private adapters in plaintext) and **opt-in Epistemic Vaults**, where high-value conversations or curated corpora enter training under differentially private SGD (`DP-SGD`) in exchange for fee rebates and perpetual royalty streams.
+### 16.5 Civilization-Scale Extensions: Commerce Privacy, Embodiment, Science, and Perpetual Memory
 
-### 16.5 Next-Generation Agent Substrate, Tiled opML, and Multi-Hardware ABI
-
-Completing the transition from stateless API tools to persistent digital actors requires upgrading five interfaces discovered to be stubbed or scalar-only in `v1.1.0`:
-- **`SoulCapsuleV2` incremental verifiable memory:** Replaces monolithic snapshots with an encrypted incremental Merkle-DAG stored in *The Crypt*, emitting a compact `MemoryAccessProof` bound directly into cognitive receipts.
-- **Real `tool_io_commitments_root` and composable `SKILL.isop`:** Every external tool invocation commits cryptographic input/output digests inside receipts (`ollama.rs` moves beyond `TOOL_IO_NONE`), enabling signed, metered `RV64IM` `SKILL.isop` packages callable across agent pipelines.
-- **Hierarchical swarm delegation (`DelegatedSubMandate`):** Parent sovereign agents may delegate subtasks across a DAG of worker agents with monotonic capability attenuation and hard sub-budget ceilings.
-- **Two-Level Tiled `opML` bisection:** Replaces the 4-op scalar `bisection_vm.rs` (`<= 65,536` steps) with **Level 1** bisection down to the disputed Transformer block or MoE expert and **Level 2** bisection into `16x16` quantized `Int8/Q16` matrix tiles verifiable in `< 50,000` `RV64IM` cycles on-chain, complemented by stochastic ZK-STARK spot-checks over confidential TEE hardware (NVIDIA Hopper/Blackwell CC, Intel TDX, AWS Nitro).
-- **Multi-backend `ISOPOLIA_WORKER_V2` ABI and commercial rails:** Removes the Metal-only limitation of `popc_gpu_worker.rs` in favor of a unified ABI covering `Metal`, `CUDA`, `ROCm`, `Vulkan`, `Edge-NPU`, and `CPU-SIMD`, alongside a latency-tolerant **`Track 2-Orbit`** VDF-interleaved PoPC lane tailored to orbital solar compute. Above the worker layer, gateway nodes expose the unified 2026 agentic commerce stack: **`MCP`** (tools/context), **`A2A`** (agent cards and multi-day delegation), **`x402`** (HTTP `402` micropayments), **`AP2`/`ACP`** (payment mandates and checkout), and **`ERC-8004`** (identity, reputation, and validation registries).
-
----
-
-### 16.6 Civilization-Scale Extensions: Commerce Privacy, Embodiment, Science, and Perpetual Memory
-
-To complete the protocol horizon from week-one practicality to multi-decade civilizational resilience, `v2.1.0` specifies six modular extensions built strictly atop *Biome Lanes*, *The Crypt*, and *FastPath* without altering *Noyau-0*:
-1. **Commercial privacy without L1 opaqueness:** While *Noyau-0* stays fully transparent with zero shielded pools, enterprises and autonomous agents routinely negotiate wholesale compute pricing, R&D licensing, or payroll requiring unit-invoice confidentiality. Bilateral Tri-Hybrid `FastPath` channels therefore support **selective Viewing Keys** and zero-knowledge **Association Set** compliance proofs (following [13]): only net settlement totals touch L1, while auditors and regulators can verify lawful origin on authorized disclosure.
-2. **Embodied AI and robotics (`PoPW`, *Proof-of-Physical-Work*):** Autonomous agents leasing drones, manipulators, sensors, or self-driving laboratories settle physical tasks through hardware-signed sensor attestations (`TPM` / `Secure Element`) paired with multi-sensor escrow triggers. Safety invariance relies on a mandatory **local physical human E-Stop** capable of cutting actuator power at any instant without violating Law `L3` over the agent's on-chain balances.
-3. **Atomic math and science bounties (*The Forum*):** Any human, university, or autonomous agent may lock `ISOP` behind a machine-checkable **Lean 4 / Coq theorem** or deterministic simulation predicate. The first entity (human or AI, including `ISOPOLIA-M`) submitting a proof that clears mechanical verification collects the escrowed bounty atomically with zero discretionary review delay.
-4. **Perpetual civilizational archives (`PerpetualArchiveVault`):** Extending the `Stake-to-Use` mechanism into *The Crypt*, a one-time endowment stakes `ISOP` whose realized yield pays `10/30 + RaptorQ` storage guardians perpetually across Earth, Moon, and Mars, preserving scientific datasets, historical records, and `ISOPOLIA-M` genesis checkpoints long past their creators' lifetimes.
+Built strictly atop *Biome Lanes*, *The Crypt*, and *FastPath* without modifying *Noyau-0*, six modular extensions anchor long-horizon civilizational utility:
+1. **Commercial privacy without L1 opaqueness:** While *Noyau-0* stays fully transparent with zero shielded pools, enterprises and autonomous agents routinely negotiate wholesale compute pricing, R&D licensing, or payroll requiring unit-invoice confidentiality. Bilateral Tri-Hybrid `FastPath` channels therefore support **selective Viewing Keys** and zero-knowledge **Association Set** compliance proofs (following [13]): only net settlement totals touch L1, while auditors verify lawful origin on authorized disclosure.
+2. **Embodied AI and robotics (`PoPW`, *Proof-of-Physical-Work*):** Autonomous agents leasing drones, manipulators, sensors, or self-driving laboratories settle physical tasks through hardware-signed sensor attestations (`TPM` / `Secure Element`) paired with multi-sensor escrow triggers and a mandatory **local physical human E-Stop** cutting actuator power at any instant without violating Law `L3` over on-chain balances.
+3. **Atomic math and science bounties (*The Forum*):** Any human, university, or autonomous agent may lock `ISOP` behind a machine-checkable **Lean 4 / Coq theorem** or deterministic simulation predicate. The first entity submitting a proof that clears mechanical verification collects the escrowed bounty atomically with zero discretionary delay.
+4. **Perpetual civilizational archives (`PerpetualArchiveVault`):** A one-time endowment stakes `ISOP` whose realized yield pays `10/30 + RaptorQ` storage guardians perpetually across Earth, Moon, and Mars, preserving scientific datasets, historical records, and formal proofs indefinitely.
 5. **Native `C2PA` provenance anchoring (*Biome Lanes*):** Batched Merkle roots anchor hardware-signed `C2PA` media and sensor hashes alongside `AuthRoot` signatures at negligible per-item cost, allowing anyone to distinguish physical captures cryptographically from AI-generated artifacts.
-6. **Certified low-carbon and orbital energy telemetry:** Compute operators may publish attested energy-source descriptors (curtailed renewables, nuclear, or orbital solar *Track 2-Orbit*) so enterprises and regulatory regimes can route *Forge* workloads by environmental preference purely through open market choice and zero operator censorship.
+6. **Certified low-carbon and orbital energy telemetry:** Compute operators may publish attested energy-source descriptors (curtailed renewables, nuclear, or orbital solar *Track 2-Orbit*) so enterprises and regulatory regimes can route *Forge* workloads by environmental preference through open market choice and zero operator censorship.
 
 ## 17. Post-Lattice Cryptographic Agility and Autonomous AI Swarm Defense
 
@@ -1232,7 +1210,7 @@ Under normal operation, a transaction reveals only **one valid Merkle leaf** (ad
 
 ### 17.2 Permissionless Zero-Day Crypto-Breaker (Proof-of-Break)
 
-Legacy migration rules (`advance_protocol_pq_phase`, `F-03`) required an Ed25519 quorum certificate and a sequential 21-day ladder (`3 x 10,080` Beats), creating a catastrophic deadlock if elliptic curves break abruptly. `v2.0.0` replaces discretionary governance delay with an autonomous **`Crypto-Breaker`**:
+Legacy migration rules (`advance_protocol_pq_phase`, `F-03`) required an Ed25519 quorum certificate and a sequential 21-day ladder (`3 x 10,080` Beats), creating a catastrophic deadlock if elliptic curves break abruptly. `v2.2.0` replaces discretionary governance delay with an autonomous **`Crypto-Breaker`**:
 - **Nothing-up-my-sleeve canary keys:** Genesis pins deterministic public canary keys (derived via domain-separated hashing of public mathematical constants) for every cryptographic suite (`Ed25519`, `ML-DSA-87`, `ML-KEM-1024`, `HQC-256`).
 - **Atomic stripping at `beat + 1`:** Any researcher or autonomous *Thymus* agent discovering a break submits a permissionless `CryptoBreakProof` transaction carrying a valid forged signature or recovered secret against the corresponding canary key. Upon deterministic verification inside *Noyau-0*, **zero validator votes are required**: the compromised suite is atomically masked off inside `AlgorithmPolicyBitmap` at `beat + 1`, transactions automatically pivot to surviving `AuthRoot` branches (ultimately `SLH-DSA`), and a protocol security bounty rewards the finder immediately.
 
@@ -1261,7 +1239,7 @@ All transport sessions enforce NIST SP 800-38D **mandatory AES-GCM rekeying** ev
   <rect x="24" y="44" width="406" height="218" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" rx="4"/>
   <text x="227" y="61" text-anchor="middle" class="s-hdr">Ring 3: Experimental, Shadow Mode &amp; Canary Sandbox</text>
   <rect x="44" y="72" width="366" height="174" fill="#eef2f6" stroke="#475569" stroke-width="1.2" rx="4"/>
-  <text x="227" y="89" text-anchor="middle" class="s-hdr">Ring 2: ISOPOLIA-M, RV64IM Plugins, Inference &amp; Markets</text>
+  <text x="227" y="89" text-anchor="middle" class="s-hdr">Ring 2: Biome Lanes, RV64IM Plugins, Inference &amp; Markets</text>
   <rect x="66" y="101" width="322" height="128" fill="#e2e8f0" stroke="#334155" stroke-width="1.2" rx="4"/>
   <text x="227" y="119" text-anchor="middle" class="s-hdr">Ring 1: FastPath, Escrow, Interzone Bridges &amp; Swaps</text>
   <rect x="92" y="132" width="270" height="80" fill="#1e293b" stroke="#0f172a" stroke-width="1.5" rx="4"/>
@@ -1303,7 +1281,7 @@ All transport sessions enforce NIST SP 800-38D **mandatory AES-GCM rekeying** ev
 ### 17.4 Four-Ring Blast-Radius Compartments, Verified N-Version Defense, and Sovereign Custody
 
 To withstand autonomous AI swarms probing implementations continuously for zero-day exploits:
-- **Four-Ring Blast-Radius Isolation:** Ring 0 (*Noyau-0* bare transfers, staking, `AuthRoot`, and `Crypto-Breaker`) remains mathematically isolated from Ring 1 (`FastPath`, `Escrow`, interzone bridges, atomic swaps), Ring 2 (`RV64IM` plugins, inference, `ISOPOLIA-M`, markets), and Ring 3 (Shadow Mode, experimental canaries). Even a total emergency pause of Ring 2 leaves payments and validator finality completely operational.
+- **Four-Ring Blast-Radius Isolation:** Ring 0 (*Noyau-0* bare transfers, staking, `AuthRoot`, and `Crypto-Breaker`) remains mathematically isolated from Ring 1 (`FastPath`, `Escrow`, interzone bridges, atomic swaps), Ring 2 (`Biome Lanes`, `RV64IM` plugins, inference, markets), and Ring 3 (Shadow Mode, experimental canaries). Even a total emergency pause of Ring 2 leaves payments and validator finality completely operational.
 - **Hardened N-Version & Machine-Checked Verification:** The C11 reference client graduates to a formally verified **CompCert / Zig / Lean-4 extracted** engine inside `isopolia-arbitrator`, expanding N-version execution to `RV64IM`, PQ signature verifiers, and STARK verifiers, backed by continuous `Kani`, `Verus`, and `Aeneas` proof obligations in CI over all monetary state transitions.
 - **Strict `ValidExploitClass` in *Thymus* (`F-07`):** Replaces the permissive `Err(_)` check in `poe_verify.rs` (which let trivial guest divide-by-zero traps freeze healthy modules for 24 hours) with an explicit `ValidExploitClass` taxonomy covering invariant violation, memory-sandbox escape, N-version divergence, and gas-meter bypass across `BiomeVM`, `RV64IM`, and `inference`.
 - **Vault, Guardian, and Agent Custody Hardening (`F-05`, `F-08`, `F-09`):** `ISOWLT03` upgrades local vault encryption to memory-hard **Argon2id** and completely decouples hot signing keys from an air-gapped cold `SLH-DSA` root. Guardian panels (`11-of-31`) require dual-math **`ML-DSA-87 ∧ SLH-DSA`**, enforce a **72-hour timelock** (`30` days interplanetary) with immediate **owner veto**, and prohibit erasing `slh_pk` without proof of life. Sovereign `did:isop` agents store signing shares in heterogeneous **2-of-3 MPC/TEE custody** with Proactive Secret Sharing (`PSS`) re-encryption of `SoulCapsuleV2` roots.
@@ -1444,16 +1422,15 @@ Isopolia claims no biological privilege and indulges no sentimental anthropomorp
 
 Launching a healthy network excludes both the authoritarian inertia of a permanent founding team and the immediate chaos of an unguarded chain exposed to Day-1 eclipse attacks. Isopolia's institutional emancipation follows a public timetable etched into logical-beat milestones: at genesis ($h = 0$), the narrow *Block 1* validator set (`21` to `35` vetted nodes) and *Stage I* provide deterministic bootstrap without premature exposure; each quarter of `131,490` beats mechanically trims *Block 1* weight by `25%` until its **total extinction at `525,960` beats (`1` Julian year)** in favor of full *Block 2* consensus; then, upon crossing beat **`1,051,920` (`2` Julian years)**, Genesis Council privileges expire irreversibly and legislative authority unlocks cleanly under the Cold-Start guard (`STAGE1_ELIGIBLE_MIN = 21` clusters and `STAGE1_POP_CITIZEN_MIN = 7` active human citizens) into the `21`-peer jury, expanding later into the `31/15` and `101/45` chambers. Zero spoken promises are required: anyone reading the code inspects the constitutional countdown carved into the genesis block and verifies each milestone by its own independent audit.
 
-### 19.4 Four-Wave Engineering Rollout (Waves 0 Through 3)
+### 19.4 Three-Wave Engineering Rollout (Waves 0 Through 2)
 
-Implementation progresses strictly through verifiable, independently testable milestones so the running two-node and multi-region testnets remain healthy throughout development:
+Implementation progresses strictly through verifiable, independently testable milestones so the running multi-node testnet stays healthy throughout the pre-Mainnet freeze:
 
-| Wave | Release Target | Core Deliverables and Verification Gate |
+| Wave | Status & Target | Core Deliverables and Verification Gate |
 |---|---|---|
-| **Wave 0 (`P0`)** | **Security Hardening `v1.2`** | Remediate `F-01` through `F-11`: consensus `AuthRoot`, Tri-Hybrid P2P/TPKE, 0-day `Crypto-Breaker`, strict `ValidExploitClass`, $\mathbb{F}_{p^3}$ STARK beacon, timelocked Dual-Math guardians, `ISOWLT03` Argon2id, `PoP` `N < 50` deadlock fix & `65%` cap alignment. |
-| **Wave 1 (`V1.5`)** | **Replicated Biome & Zero-Capital** | Consensus-replicated *Biome Lanes* (`EcosystemBatch`, `RV64IM` on-chain, MMR pruning), `Work-to-Stake` (`AutoBondVault`, `0 ISOP` VDF `CounterExample`, `RevenueLienClause`), `hashlock_sha256` atomic `BTC`/`ETH`/`USDC` swaps, initial `SKILL.isop` + `MCP`/`x402` server. |
-| **Wave 2 (`V2.0`)** | **Native AI `ISOPOLIA-M`** | New crate `isopolia-train` (Sparse MoE + `DiLoCo`/`DisTrO` + `RLVR`), 3-layer *Proof-of-Improvement*, Shadow-Mode *Cognitive Crucible*, 2-level tiled `opML` bisection, `ISOPOLIA_WORKER_V2` multi-GPU ABI, *Stake-to-Use*, *Epistemic Vaults*, and `SoulCapsuleV2`. |
-| **Wave 3 (`V3.0`)** | **Interplanetary `ISOPOLIA-SOL`** | Light-Cone Finality Zones (`Terra`/`Luna`/`Mars`), `Law L1-Sol` + `isopolia-isl-stark` (`45-80 KiB` checkpoints), `isopolia-dtn` (`BPv7`/`LTP`/`RaptorQ`/`CGR`), 3-layer relativistic time + `XNAV` anchors, `SEU_SCRUB_RETRY` + `RS(255, 223)`, and Interplanetary Federalism. |
+| **Wave 0 (`P0`)** | **Completed (`v1.2`)** | Remediated `F-01` through `F-11`: consensus Taproot `AuthRoot`, Tri-Hybrid P2P/`FastPath` (`X25519+ML-KEM-1024+HQC-256`), 0-day `Crypto-Breaker`, strict `ValidExploitClass`, $\mathbb{F}_{p^3}$ STARK beacon, timelocked Dual-Math guardians, `ISOWLT03` memory-hard vault, and `PoP` `N < 50` deadlock fix + `65%` cap alignment. |
+| **Wave 1 (`V1.5`)** | **Completed (Code Freeze)** | Pre-Genesis `BlockHeader` (`zone_id: u16`, `ecosystem_roots_merkle`), replicated *Biome Lanes* (`0x09..0x0B`), trustless `hashlock_sha256` HTLC atomic swaps (`isopolia-noyau0`), `Work-to-Stake` (`AutoBondVault`, `WorkToValidateVault`, `ZeroCapCounterExampleTicket`, `RevenueLienClause`), Swarm Velocity Circuit-Breakers (`depth <= 8`, adaptive co-sign), genesis canary root, MCP `1.2.0` tools, and `sdk/skills/isopolia-agent/SKILL.md`. |
+| **Wave 2 (`V2.0`)** | **Post-Mainnet Horizon** | `ISOPOLIA-SOL` Light-Cone Finality Zones (`Terra`/`Luna`/`Mars`), `Law L1-Sol` + `isopolia-isl-stark` (`45-80 KiB` checkpoints), `isopolia-dtn` (`BPv7`/`LTP`/`RaptorQ`/`CGR`), 3-layer relativistic time + `XNAV` anchors, `SEU_SCRUB_RETRY` + `RS(255, 223)`, `PoP-v35` `2^32` STARK-FRI accumulator, and civilization extensions (`PoPW`, `PerpetualArchiveVault`, `C2PA`). |
 
 ### 19.5 Genesis Digest, Closing Seal, and Open Call to Reason
 
@@ -1462,8 +1439,8 @@ Across servers they do not own, to the minds traversing this century, to researc
 I now step back behind the anonymity of verifiable mathematics. A free architecture needs neither master nor idol to stand: if the equations hold and the keys belong to those who think and build, the edifice stands on its own and the gate outside remains open and free.
 
 ```text
-ISOPOLIA PROTOCOL v2.1.0 (Public Formal Specification)
-Edition    : Sovereign Interplanetary Cognition (Baseline: v1.1.0 28-Crate Runtime)
+ISOPOLIA PROTOCOL v2.2.0 (Public Formal Specification)
+Edition    : Model-Agnostic Sovereign & Interplanetary (Baseline: v1.1.0 + Waves 0-1)
 Supply Cap : 16,180,339 ISOP (0.00 ISOP Initial Genesis Supply)
 Author     : Isopolis <isopolis@protonmail.com>
 Date       : December 2026
@@ -1544,12 +1521,15 @@ Hardened at compile time through static assertions (`const assert!`), the consti
 
 | Normative Symbol | Exact Value in Code | Meaning and Invariant Role |
 |---|---|---|
-| `PUBLIC_SPEC_EDITION` | `v2.1.0` | Sovereign Interplanetary Cognition Edition (built atop audited `v1.1.0` baseline) |
+| `PUBLIC_SPEC_EDITION` | `v2.2.0` | Model-Agnostic Sovereign & Interplanetary Edition (Waves 0-1 verified) |
 | `AUTH_ROOT_FAMILIES` | `5` (`32 B` BLAKE3 root) | `Ed25519`, `ML-DSA-87`, `SLH-DSA-256s`, `STARK-Auth`, Dual-Math AND-gates (`+1 B` nominal) |
 | `CRYPTO_BREAKER_DELAY` | `1` Beat | Atomic `AlgorithmPolicyBitmap` stripping on valid canary `CryptoBreakProof` (0 validator votes) |
 | `STARK_FRI_FIELD` | `F_p^3` (`192`-bit) | Cubic extension DEEP-FRI soundness (`>= 96`-bit post-Grover) + `24-32` bit PoW grinding |
 | `POP_ACCUMULATOR_CAP` | `2^32` citizens | Post-quantum STARK-FRI Merkle accumulator (`PoP-v35`, zero remote video KYC in Tier-A) |
 | `MODEL_LINEAGE_CAP_BPS` | `2_500` (`25%`) | Maximum AI Chamber seat weight per foundation-model lineage |
+| `MAX_SWARM_DELEGATION_DEPTH` | `8` hops | Hard recursive sub-mandate attenuation ceiling (`isopolia-agent`) |
+| `TERRA_L1_ZONE_ID` | `0` (`u16`) | Genesis `BlockHeader::zone_id` reservation for `ISOPOLIA-SOL` |
+| `HTLC_HASHLOCK_ALG` | `SHA-256` (`32 B`) | Constant-time non-custodial atomic swap hashlock (`isopolia-noyau0`) |
 | `CONSTITUTIONAL_COURT` | `5H + 4AI` (`7/9`) | Mixed non-dilutable supermajority Constitutional Court |
 | `MARS_UNBOND / DISPUTE` | `43_200` / `30_240` Beats | Earth-Mars conjunction-safe unbonding (`30 d`) and channel dispute (`21 d`) |
 | `CLASS_3A_INTERPLAN_TL` | `129_600` Beats (`90 d`) | Relativistic constitutional timelock + `>= 2/3` inhabited realms ratification |
@@ -1678,7 +1658,7 @@ For the *VDF Beacon*, `crates/isopolia-vdf/src/classgroup.rs` transparently deri
 
 Under the adversarial calibration established above, the **`Bits2048`** profile (`2,048` bits, roughly `128`-bit classical security) is **mandatory for Mainnet Genesis**, reserving `Bits1024` strictly for laboratory test benches. Because Shor's algorithm also threatens class groups at the quantum horizon, Phase 4 prepares migration of the *Beacon* toward a quantum-resistant **`commit-reveal / STARK`** construction tested alongside *The Crucible*.
 
-**D.4 Edition `v2.1.0` Post-Lattice Upgrade (`AuthRoot`, `HQC-256`, and `F_p^3` STARK)**
+**D.4 Edition `v2.2.0` Post-Lattice Upgrade (`AuthRoot`, `HQC-256`, and `F_p^3` STARK)**
 
 Building on `NIST FIPS 203/204/205`, `NIST IR 8547`, and the selection of `HQC` as a structurally independent code-based backup KEM, `v2.0.0` adds three defense-in-depth primitives: (1) consensus-validated **5-family Taproot `AuthRoot`** combining `Ed25519`, `ML-DSA-87`, `SLH-DSA-SHAKE-256s`, `STARK-Auth`, and conjunction gates with `+1` byte nominal wire overhead; (2) **Tri-Hybrid `X25519 + ML-KEM-1024 + HQC-256`** key derivation across P2P (`isopolia-p2p`), `FastPath`, sealed mempools, and *Thymus* PoE envelopes with mandatory NIST SP 800-38D rekeying every $2^{20}$ packets or 1 hour; and (3) a **cubic-extension $\mathbb{F}_{p^3}$ DEEP-FRI STARK verifier** (`192`-bit classical / `>= 96`-bit post-Grover) incorporating `24-32` bit PoW grinding and fully decoupled beacon entropy.
 
@@ -1781,9 +1761,9 @@ Years of research in distributed consensus, sequential cryptography, mechanism d
 15. **[MCP/A2A/Rails]** Anthropic (*Model Context Protocol*, 2024), Google (*A2A*, 2025; *AP2*, 2025), Coinbase/LF (*x402*, 2025), OpenAI/Stripe (*ACP*, 2025), Ethereum (*ERC-8004*, 2025).
 16. **[NIST-PQC24]** NIST. *FIPS 203 (ML-KEM)*, *FIPS 204 (ML-DSA)*, and *FIPS 205 (SLH-DSA)*, Post-Quantum Cryptography Standards, August 2024.
 17. **[UE-23/26]** European Union: *Regulation (EU) 2023/1114* (MiCA), *Regulation (EU) 2023/1113* (*Travel Rule*), *Regulation (EU) 2024/1624* (AMLR Art. 79), *Regulation (EU) 2024/1689* (*EU AI Act*, Art. 50) amended by *Regulation (EU) 2026/1744* (*Digital Omnibus on AI*, July 27, 2026), *Directive (EU) 2024/2853* (Product Liability Directive), and *Regulation (EU) 2016/679* (GDPR Art. 35, DPIA).
-18. **[DiLoCo23/25]** Douillard, A., Feng, Q., Rusu, A. A. et al. "DiLoCo: Distributed Low-Communication Training of Language Models" (*arXiv:2311.08105*, 2023); Prime Intellect, *OpenDiLoCo / INTELLECT-1* (2024-2025).
-19. **[DisTrO24/25]** Peng, B., Quesnelle, J., Kingma, D. P. *DisTrO / DeMo: Decoupled Momentum Optimization for Low-Bandwidth Distributed Pretraining* (Nous Research, *Psyche*, 2024-2025).
-20. **[RLVR25]** DeepSeek-AI. "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning" (*arXiv:2501.12948*, 2025).
+18. **[MCP-A2A-25]** Anthropic, *Model Context Protocol (MCP) Specification* (`2024-11-05` / `2025`), and Google / Linux Foundation, *Agent2Agent (A2A) Protocol Specification* (2025).
+19. **[x402-AP2-25]** Coinbase, *x402: HTTP 402 Native Internet Payments*, Google *AP2 / ACP* Agentic Payment Mandates, and Ethereum *ERC-8004* Trustless Agent Registries (2025-2026).
+20. **[C2PA-24]** Coalition for Content Provenance and Authenticity. *C2PA Technical Specification v2.1* (2024-2025).
 21. **[DTN-BPv7]** Burleigh, S., Fall, K., Birrane, E. *Bundle Protocol Version 7 (BPv7)*, IETF RFC 9171, January 2022.
 22. **[DTN-BPSec]** Birrane, E., McKeever, K. *Bundle Protocol Security (BPSec)*, IETF RFC 9172, January 2022.
 23. **[DTN-LTP]** Ramadas, M., Burleigh, S., Farrell, S. *Licklider Transmission Protocol (LTP)*, IETF RFC 5326, September 2008.
