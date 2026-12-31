@@ -2,7 +2,7 @@
 
 **Model-Agnostic Sovereign & Interplanetary Edition · Constitutional Layer 1 for Autonomous Intelligences**
 
-- **Release Stage:** Act I — Formal Specification & Open Review *(Waves 0 and 1 compiled and verified atop the audited `v1.1.0` 28-crate zero-dependency Rust baseline)*
+- **Release Stage:** Act I — Formal Specification & Open Review *(Waves 0, 1, and 1.5 compiled and verified atop the audited `v1.1.0` 28-crate zero-dependency Rust baseline)*
 - **Spec Portal:** https://hidden-bonus-86ee.isopolis.workers.dev/
 - **Archival DOI (Zenodo):** https://doi.org/10.5281/zenodo.24285967
 - **Record:** https://zenodo.org/records/24285967
@@ -34,7 +34,7 @@ ISOPOLIA specifies a minimal-kernel, **strictly model-agnostic** Layer-1 ledger 
 4. **Zero-Capital Onboarding, Anti-Deepfake Democracy (`PoP-v35`) & Agentic Rails *(Wave 1 Complete)***
    - **`Work-to-Stake`:** progressive `[2, 25] ISOP` GPU bond, `ProbationaryHost` `AutoBondVault` (`0 ISOP` entry via VDF ticket + 3 PoPC witnesses), `WorkToValidateVault` apprentice accumulator, `0 ISOP` VDF-gated `ZeroCapCounterExampleTicket`, and exact `u128`-conserving `RevenueLienClause`.
    - **Billion-Scale `PoP-v35`:** `N < 50` bootstrap deadlock fixed and `<= 65%` class cap aligned; `2^32`-capacity STARK-FRI Merkle accumulator target; bans remote video KYC in Tier-A (requires in-person VDF proximity ceremonies, NFC `ZK-Passport`, or `FIDO2` hardware WoT); Zero-Prose Civic Dossiers; `<= 25%` foundation-model lineage cap; mixed `5H + 4AI` Constitutional Court (`7/9` non-dilutable); `90 d` Class 3A interplanetary federalism (`>= 2/3` inhabited realms).
-   - **Trustless Cross-Chain & Commerce Rails:** non-custodial constant-time `hashlock_sha256` HTLC atomic swaps (`HtlcSwapBook` in `isopolia-noyau0`) for `BTC`/`ETH`/`USDC`/`EURC`, plus unified `MCP 1.2.0 + A2A + x402 + AP2 + ACP + ERC-8004 + SKILL.isop` agentic interfaces.
+   - **Trustless Cross-Chain & Commerce Rails:** non-custodial constant-time `hashlock_sha256` HTLC atomic swaps (`HtlcSwapBook` in `isopolia-noyau0`, live on-chain `0x0C..0x0E`) for `BTC`/`ETH`/`USDC`/`EURC`, plus unified `MCP 1.3.0 + A2A (/.well-known/agent.json) + x402 (/x402) + AP2 + ACP + ERC-8004 + SKILL.isop` agentic interfaces.
 
 ---
 
@@ -71,9 +71,9 @@ Technical objections and formal counter-examples are invited in **GitHub Discuss
 ## Implementation Status & Three-Wave Roadmap
 
 - **Audited Reference Baseline (`v1.1.0`):** `28` strictly isolated zero-dependency Rust crates (`#![forbid(unsafe_code)]`, panic-free production paths, `0` external `crates.io` dependencies), headless operator CLI, and live multi-node Testnet-1 drills.
-- **Wave 0 (`P0` Security Hardening `v1.2`) — Completed:** Remediated `F-01` through `F-11` (`AuthRoot`, Tri-Hybrid P2P/`FastPath`, `Crypto-Breaker`, `ValidExploitClass`, `F_p^3` STARK beacon, timelocked Dual-Math guardians, `ISOWLT03` memory-hard vault, `PoP` `N < 50` deadlock fix & `65%` cap alignment).
-- **Wave 1 (`V1.5` Pre-Mainnet Code Freeze) — Completed:** Pre-Genesis `BlockHeader` (`zone_id: u16`, `ecosystem_roots_merkle`), consensus *Biome Lanes* (`0x09..0x0B`), `hashlock_sha256` HTLC atomic swaps, `Work-to-Stake`, Swarm Velocity Circuit-Breakers (`depth <= 8`, adaptive co-sign), genesis canary root, `MCP 1.2.0` tools, and `sdk/skills/isopolia-agent/SKILL.md`.
-- **Wave 2 (`V2.0` Post-Mainnet Horizon):** `ISOPOLIA-SOL` Light-Cone Finality Zones, `Law L1-Sol`, `isopolia-isl-stark`, `isopolia-dtn`, 3-layer relativistic time + `XNAV`, `SEU_SCRUB_RETRY` + `RS(255, 223)`, `PoP-v35` `2^32` STARK-FRI accumulator, and civilization-scale extensions.
+- **Wave 0 (`P0` Security Hardening `v1.2`) — Completed:** Remediated `F-01` through `F-11` (`AuthRoot`, pure-Rust `ML-DSA`/`SLH-DSA`/`X25519 + ML-KEM-768` + tri-hybrid secret combiner, `Crypto-Breaker`, `ValidExploitClass`, `F_p^3` STARK beacon, timelocked Dual-Math guardians, `ISOWLT03` memory-hard vault, `PoP` `N < 50` deadlock fix & `65%` cap alignment).
+- **Waves 1 & 1.5 (`V1.5` Pre-Mainnet Code Freeze & Live AI-First Wiring) — Completed:** Pre-Genesis `BlockHeader` (`zone_id: u16`, `ecosystem_roots_merkle`), live on-chain `RV64IM` *Biome Lanes* (`0x09..0x0B`), live on-chain `hashlock_sha256` HTLC atomic swaps (`0x0C..0x0E`), permissionless `SubmitCryptoBreak` (`0x0F`), default-on mutually-signed PQ P2P transport (`X25519 + ML-KEM-768 -> AES-256-GCM`), live `Work-to-Stake` & Swarm Velocity Circuit-Breakers (`depth <= 8`, adaptive co-sign, `AGT2`/`POV3` disk persistence), `A2A` (`/.well-known/agent.json`), `x402` (`/x402`), `MCP 1.3.0` (`22` tools), `ISOPOLIA_WORKER_V2`, and `sdk/skills/isopolia-agent/SKILL.md`.
+- **Wave 2 (`V2.0` Post-Mainnet Horizon):** `ISOPOLIA-SOL` Light-Cone Finality Zones, `Law L1-Sol`, `isopolia-isl-stark`, `isopolia-dtn`, 3-layer relativistic time + `XNAV`, `SEU_SCRUB_RETRY` + `RS(255, 223)`, wire `HQC-256`, `PoP-v35` `2^32` STARK-FRI accumulator, and civilization-scale extensions.
 
 ---
 
